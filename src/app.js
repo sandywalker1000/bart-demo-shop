@@ -15,7 +15,7 @@ const db = mysql.createConnection({ host: 'localhost', user: 'root', password: '
 
 // SQL injection
 app.get('/user', (req, res) => {
-  db.query("SELECT * FROM users WHERE name = '" + req.query.name + "'", (err, rows) => res.json(rows));
+  db.query("SELECT * FROM users WHERE name = ?", [req.query.name], (err, rows) => res.json(rows));
 });
 
 // Command injection
