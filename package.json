@@ -1,0 +1,14 @@
+{
+  "name": "bart-demo-shop",
+  "version": "1.0.0",
+  "description": "Intentionally vulnerable demo app for security tool demonstrations. Do not deploy.",
+  "main": "src/app.js",
+  "scripts": { "start": "node src/app.js" },
+  "dependencies": {
+    "express": "4.16.0",
+    "lodash": "4.17.4",
+    "minimist": "1.2.0",
+    "jsonwebtoken": "8.5.0",
+    "mysql": "2.15.0"
+  }
+}
